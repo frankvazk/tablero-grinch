@@ -1,0 +1,55 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background: 
+    url('/assets/img/background.jpg') center center / cover no-repeat fixed,
+    linear-gradient(135deg, rgba(10, 61, 46, 0.7) 0%, rgba(26, 93, 62, 0.7) 50%, rgba(10, 61, 46, 0.7) 100%);
+  min-height: 100vh;
+  padding: 0;
+  overflow: hidden;
+  position: relative;
+  margin: 0;
+}
+
+body::before {
+  content: '❄️';
+  position: fixed;
+  top: 10%;
+  left: 5%;
+  font-size: 2rem;
+  opacity: 0.3;
+  animation: float 4s ease-in-out infinite;
+  pointer-events: none;
+  z-index: 0;
+}
+
+body::after {
+  content: '❄️';
+  position: fixed;
+  top: 20%;
+  right: 8%;
+  font-size: 1.5rem;
+  opacity: 0.3;
+  animation: float 5s ease-in-out infinite;
+  animation-delay: 2s;
+  pointer-events: none;
+  z-index: 0;
+}
+
+#root {
+  width: 100%;
+  max-width: 100%;
+  height: 100vh;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+

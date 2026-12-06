@@ -1,0 +1,72 @@
+.app {
+  width: 100%;
+  position: relative;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.app-header {
+  position: relative;
+  margin-bottom: 10px;
+  padding: 10px 0;
+  flex-shrink: 0;
+}
+
+.app-title {
+  text-align: center;
+  color: #ff6b6b;
+  font-size: 1.8rem;
+  text-shadow: 
+    2px 2px 0px #000,
+    4px 4px 8px rgba(0, 0, 0, 0.5);
+  font-weight: bold;
+  letter-spacing: 2px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin: 0;
+}
+
+.title-emoji {
+  font-size: 1.8rem;
+  animation: bounce 2s ease-in-out infinite;
+  display: inline-block;
+}
+
+.title-emoji:nth-child(1) {
+  animation-delay: 0s;
+}
+
+.title-emoji:nth-child(3) {
+  animation-delay: 1s;
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0) scale(1);
+  }
+  50% {
+    transform: translateY(-10px) scale(1.1);
+  }
+}
+
+@media (max-width: 768px) {
+  .app-title {
+    font-size: 1.3rem;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  
+  .title-emoji {
+    font-size: 1.5rem;
+  }
+  
+  .app-header {
+    margin-bottom: 8px;
+    padding: 8px 0;
+  }
+}
+
